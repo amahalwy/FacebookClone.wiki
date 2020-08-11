@@ -35,13 +35,15 @@
         id: 1,
           body: "",
           wall_id: 1,
-          author_id: 1
+          author_id: 1,
+          comments: []
       },
       2: {
         id: 1,
           body: "",
           wall_id: 2,
-          author_id: 2
+          author_id: 2,
+          comments: []
       }
     }
   },
