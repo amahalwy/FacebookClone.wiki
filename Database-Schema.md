@@ -14,7 +14,7 @@
 
 * index on `username, unique: true`
 * index on `session_token, unique: true`
-* index on `wall_id, unique: true`; foreign key
+* index on `wall_id, unique: true`; foreign key on walls table
 
 ### **`comments`**
 
@@ -27,7 +27,7 @@
 | created_at      | datetime | not null |
 | updated_at      | datetime | not null |
 
-* index on `post_id and author_id`; foreign keys
+* index on `post_id and author_id`; foreign keys on posts table and user table, respectively
 * Check posts table regarding tables architecture
 
 ### **`posts`**
@@ -41,7 +41,7 @@
 | created_at      | datetime | not null |
 | updated_at      | datetime | not null |
 
-* index on `wall_id and author_id`; foreign keys
+* index on `wall_id and author_id`; foreign keys on walls table and user table, respectively
 * Could this be redundant and just do comments on a wall and comments on comments?
 
 ### **`walls`**
@@ -68,3 +68,4 @@
 | updated_at      | datetime | not null |
 
 * index on `user1_id and user2_id`; represents 1 friendship
+* Foreign keys on the users table
