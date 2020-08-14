@@ -5,7 +5,8 @@
 
 ## API Endpoints
  ###  **`users`**
-   * `POST /api/users`: sign up page
+   * `POST /signup: sign up page
+  * `GET /users/:id`: user show page/profile page
 
 ***
 
