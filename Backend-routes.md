@@ -34,9 +34,9 @@
 ***
 
  ###  **`comments`**
-  * `POST /api/users/:userId`: create comment
-  * `PATCH /api/users/:userId`: edit comment
-  * `DELETE /api/users/:userId`: delete comment
+  * `POST /api/users/:userId/posts`: create comment
+  * `PATCH /api/users/:userId/posts/:postId`: edit comment
+  * `DELETE /api/users/:userId/posts/:postId`: delete comment
 
   #### Notes
   * // Posts would be on walls/feed, comments on posts
@@ -46,7 +46,7 @@
  ###  **`friends`**
   * // Pre-Notes
     * // Needs a review/chat with Joe on how to go about this
-  * `GET /api/users/:userId`: retrieve friends list for a user
+  * `GET /api/users/:userId/friends`: retrieve friends list for a user
     * // To be rendered on the "/feed" page and/or user page
   * `POST /api/users/:userId/friends`: add friend on that user's profile page 
   * `DELETE /api/users/:userId/friends/:friendId`: remove friend on that user's profile page 
