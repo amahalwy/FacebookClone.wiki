@@ -1,18 +1,23 @@
 * `/`
   * Splashpage
-* `/signup`
-  * `Sessionform`
+
 * `/login`
-  * `Sessionform`
+  * `LoginSessionForm` or,
+  * `SignupSessionform`
+
 * `/feed`
+  * `NavBarLink`
   * `PostIndex`
     * `PostIndexItem`
   * `FriendIndex`
     * `FriendIndexItem`
+  * Side links
+
 * `/users/:userId`
   * `Profile`
   * `PostIndex`
     * `PostIndexItem`
+
 * `/feed or /users/:userId`; if on own wall
   * `PostForm`
     * `CommentForm`; can comment on post
